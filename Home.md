@@ -9,4 +9,4 @@ The inspiration for this project comes from the excellent [Big-O Complexity Char
 
 These are created, partially as jokes, and partially to highlight anti-productive approaches to sorting
 
- * [Fateful Sort](algorithms/FatefulSort)
+ * [Fateful Sort](algorithm_FatefulSort)
