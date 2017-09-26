@@ -3,10 +3,10 @@ The goal of this project is to help people gain mastery of sorting algorithms in
 The inspiration for this project comes from the excellent [Big-O Complexity Chart](http://bigocheatsheet.com/) and the desire to help others see the inner workings of these algorithms.
 
 ## Algorithms
-## Real
+### Real
 
 ### Not Real
 
 These are created, partially as jokes, and partially to highlight anti-productive approaches to sorting
 
-* (Fateful Sort)[algorithms/FatefulSort]
+ * [Fateful Sort](algorithms/FatefulSort)
